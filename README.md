@@ -1,2 +1,2 @@
-# Chip_design
-My chip designs, for making with wafer.space
+# Chips
+All of the chips (semiconductors) i have made
